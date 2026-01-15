@@ -1,0 +1,53 @@
+# Git Setup - COPY THESE EXACT COMMANDS
+
+## Step 1: Navigate to Project Directory
+cd d:\projects\chitchatai
+
+## Step 2: Verify You're in Right Place
+dir pubspec.yaml
+
+## Step 3: Add All Files
+git add .
+
+## Step 4: Commit Files
+git commit -m "ChitChat AI app"
+
+## Step 5: Create GitHub Repository First!
+# Go to: https://github.com/new
+# - Repository name: chitchatai
+# - Keep it PUBLIC
+# - DON'T initialize with README
+# - Click "Create repository"
+
+## Step 6: Connect to GitHub
+# IMPORTANT: Replace YOUR_USERNAME with your actual GitHub username!
+git remote add origin https://github.com/YOUR_USERNAME/chitchatai.git
+
+## Step 7: Push to GitHub
+git branch -M main
+git push -u origin main
+
+---
+
+# COPY-PASTE VERSION (All in one block)
+
+# Navigate to project
+cd d:\projects\chitchatai
+
+# Add and commit
+git add .
+git commit -m "Initial commit: ChitChat AI voice companion"
+
+# AFTER creating repo on GitHub, replace YOUR_USERNAME:
+git remote add origin https://github.com/YOUR_USERNAME/chitchatai.git
+git branch -M main
+git push -u origin main
+
+---
+
+# IMPORTANT NOTES:
+
+1. Lines starting with # are COMMENTS - don't copy those!
+2. You MUST be in d:\projects\chitchatai directory
+3. Create GitHub repo BEFORE step 6
+4. Replace YOUR_USERNAME with your actual GitHub username
